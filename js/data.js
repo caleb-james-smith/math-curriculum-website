@@ -1,7 +1,7 @@
 export const k12Tracks = {
   regular: {
     label: 'Regular',
-    description: 'Standard K-12 progression ending with pre-calculus and statistics. Suitable for most students.',
+    description: 'Standard K-12 progression ending with pre-calculus. Suitable for most students.',
     groups: [
       {
         id: 'g-elem',
@@ -31,7 +31,6 @@ export const k12Tracks = {
           { id: 'k12-r-6', name: 'Geometry', description: 'Euclidean geometry, congruence, similarity, area, volume, and basic trigonometry.' },
           { id: 'k12-r-7', name: 'Algebra II', description: 'Polynomials, rational functions, exponentials, logarithms, and conic sections.' },
           { id: 'k12-r-8', name: 'Pre-Calculus', description: 'Trigonometric functions, sequences and series, and limits as preparation for calculus.' },
-          { id: 'k12-r-9', name: 'Statistics & Probability', description: 'Descriptive statistics, probability theory, and an introduction to statistical inference.' },
         ],
       },
     ],
@@ -69,7 +68,6 @@ export const k12Tracks = {
           { id: 'k12-a1-6', name: 'Algebra II', description: 'Polynomials, rational and exponential functions, logarithms, and conic sections.' },
           { id: 'k12-a1-7', name: 'Pre-Calculus', description: 'Trigonometric functions, sequences and series, limits, and analytic geometry.' },
           { id: 'k12-a1-8', name: 'AP Calculus AB', description: 'Differential and integral calculus of single-variable functions at the AP level.' },
-          { id: 'k12-a1-9', name: 'Statistics & Probability', description: 'Descriptive statistics, probability theory, and statistical inference (AP Statistics or equivalent).' },
         ],
       },
     ],
@@ -77,7 +75,7 @@ export const k12Tracks = {
 
   advanced2: {
     label: '2 Years Advanced',
-    description: 'Further accelerated track, starting pre-algebra in 6th grade. Reaches Multivariable Calculus or Linear Algebra by senior year.',
+    description: 'Further accelerated track, starting pre-algebra in 6th grade. Reaches Multivariable Calculus by senior year.',
     groups: [
       {
         id: 'g-elem',
@@ -104,9 +102,7 @@ export const k12Tracks = {
         courses: [
           { id: 'k12-a2-4', name: 'Algebra II', description: 'Polynomials, rational and exponential functions, logarithms, and conic sections.' },
           { id: 'k12-a2-5', name: 'Pre-Calculus', description: 'Trigonometric functions, sequences, series, limits, and analytic geometry.' },
-          { id: 'k12-a2-6', name: 'AP Calculus AB', description: 'Differential and integral calculus of single-variable functions at the AP level.' },
-          { id: 'k12-a2-7', name: 'AP Calculus BC', description: 'Further integration techniques, infinite series, parametric and polar curves at the AP level.' },
-          { id: 'k12-a2-8', name: 'Linear Algebra', description: 'Vectors, matrices, linear transformations, determinants, eigenvalues, and eigenvectors.' },
+          { id: 'k12-a2-7', name: 'AP Calculus BC', description: 'Differential and integral calculus of single-variable functions, infinite series, and parametric and polar curves at the AP level.' },
           { id: 'k12-a2-9', name: 'Multivariable Calculus', description: 'Partial derivatives, multiple integrals, line and surface integrals, and vector calculus theorems.' },
         ],
       },

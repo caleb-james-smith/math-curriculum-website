@@ -68,11 +68,11 @@ Track
 
 | Track ID | Label | Description |
 |---|---|---|
-| `regular` | Regular | Standard K-12 progression ending with pre-calculus and statistics |
+| `regular` | Regular | Standard K-12 progression ending with pre-calculus |
 | `advanced1` | 1 Year Advanced | Accelerated; reaches AP Calculus AB by senior year |
-| `advanced2` | 2 Years Advanced | Further accelerated; reaches Multivariable Calculus or Linear Algebra by senior year |
+| `advanced2` | 2 Years Advanced | Further accelerated; reaches Multivariable Calculus by senior year |
 
-> **Constraint:** Every K-12 track must contain exactly **three courses** in its Middle School group — one per grade level (Grades 6, 7, and 8). This constraint applies to all tracks and must be maintained when adding new default tracks or editing existing ones.
+> **Constraint:** Every K-12 track must contain exactly **three courses** in its Middle School group — one per grade level (Grades 6, 7, and 8) — and exactly **four courses** in its High School group — one per grade level (Grades 9, 10, 11, and 12). These constraints apply to all default tracks and must be maintained when adding new default tracks or editing existing ones.
 
 **Default groups & courses — Regular**
 
@@ -90,7 +90,6 @@ Track
 7. Geometry — Euclidean geometry, congruence, similarity, area, volume, and basic trigonometry.
 8. Algebra II — Polynomials, rational functions, exponentials, logarithms, and conic sections.
 9. Pre-Calculus — Trigonometric functions, sequences and series, and limits as preparation for calculus.
-10. Statistics & Probability — Descriptive statistics, probability theory, and an introduction to statistical inference.
 
 ---
 
@@ -110,7 +109,6 @@ Track
 7. Algebra II — Polynomials, rational and exponential functions, logarithms, and conic sections.
 8. Pre-Calculus — Trigonometric functions, sequences and series, limits, and analytic geometry.
 9. AP Calculus AB — Differential and integral calculus of single-variable functions at the AP level.
-10. Statistics & Probability — Descriptive statistics, probability theory, and statistical inference (AP Statistics or equivalent).
 
 ---
 
@@ -127,10 +125,8 @@ Track
 *High School (Grades 9–12)*
 5. Algebra II — Polynomials, rational and exponential functions, logarithms, and conic sections.
 6. Pre-Calculus — Trigonometric functions, sequences, series, limits, and analytic geometry.
-7. AP Calculus AB — Differential and integral calculus of single-variable functions at the AP level.
-8. AP Calculus BC — Further integration techniques, infinite series, parametric and polar curves at the AP level.
-9. Linear Algebra — Vectors, matrices, linear transformations, determinants, eigenvalues, and eigenvectors.
-10. Multivariable Calculus — Partial derivatives, multiple integrals, line and surface integrals, and vector calculus theorems.
+7. AP Calculus BC — Differential and integral calculus of single-variable functions, infinite series, and parametric and polar curves at the AP level.
+8. Multivariable Calculus — Partial derivatives, multiple integrals, line and surface integrals, and vector calculus theorems.
 
 ---
 
