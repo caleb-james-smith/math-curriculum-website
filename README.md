@@ -2,6 +2,10 @@
 
 A static curriculum planning website for K–12, undergraduate, and graduate mathematics education. Browse default course tracks, then customize them by reordering, adding, or removing courses. Your changes are saved in the browser.
 
+## Live Demo
+
+**<https://caleb-james-smith.github.io/math-curriculum-website/>**
+
 ## Pages
 
 | Page | Tracks available |
