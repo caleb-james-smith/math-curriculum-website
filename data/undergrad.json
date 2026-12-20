@@ -1,0 +1,89 @@
+{
+  "4year": {
+    "label": "4-Year Plan",
+    "description": "Full progression from calculus through senior-level electives over four years.",
+    "groups": [
+      {
+        "id": "g-y1",
+        "label": "Year 1",
+        "subtitle": "",
+        "courses": [
+          { "id": "ug-4y-1", "name": "Calculus I", "description": "Limits, derivatives, and an introduction to integration." },
+          { "id": "ug-4y-2", "name": "Calculus II", "description": "Integration techniques, sequences, series, and Taylor expansions." },
+          { "id": "ug-4y-3", "name": "Linear Algebra", "description": "Vectors, matrices, linear transformations, and eigenvalues." },
+          { "id": "ug-4y-4", "name": "Introduction to Proofs", "description": "Logic, set theory, mathematical induction, and core proof techniques." }
+        ]
+      },
+      {
+        "id": "g-y2",
+        "label": "Year 2",
+        "subtitle": "",
+        "courses": [
+          { "id": "ug-4y-5", "name": "Calculus III (Multivariable)", "description": "Partial derivatives, multiple integrals, and vector calculus." },
+          { "id": "ug-4y-6", "name": "Differential Equations", "description": "Ordinary differential equations, systems, Laplace transforms, and applications." },
+          { "id": "ug-4y-7", "name": "Abstract Algebra I", "description": "Groups, rings, and fields with an emphasis on proof and structure." },
+          { "id": "ug-4y-8", "name": "Real Analysis I", "description": "Rigorous treatment of limits, continuity, differentiation, and Riemann integration." }
+        ]
+      },
+      {
+        "id": "g-y3",
+        "label": "Year 3",
+        "subtitle": "",
+        "courses": [
+          { "id": "ug-4y-9", "name": "Abstract Algebra II", "description": "Advanced group theory, Galois theory, and modules." },
+          { "id": "ug-4y-10", "name": "Real Analysis II", "description": "Metric spaces, uniform convergence, and an introduction to measure theory." },
+          { "id": "ug-4y-11", "name": "Complex Analysis", "description": "Analytic functions, contour integration, residues, and conformal maps." },
+          { "id": "ug-4y-12", "name": "Topology", "description": "Metric spaces, topological spaces, compactness, and connectedness." }
+        ]
+      },
+      {
+        "id": "g-y4",
+        "label": "Year 4",
+        "subtitle": "",
+        "courses": [
+          { "id": "ug-4y-13", "name": "Senior Elective I", "description": "Choose from number theory, geometry, applied mathematics, or probability." },
+          { "id": "ug-4y-14", "name": "Senior Elective II", "description": "Choose from number theory, geometry, applied mathematics, or probability." },
+          { "id": "ug-4y-15", "name": "Senior Seminar / Capstone", "description": "Independent reading, mathematical writing, and a final research presentation." }
+        ]
+      }
+    ]
+  },
+  "3year": {
+    "label": "3-Year Plan",
+    "description": "For students entering with one year of equivalent calculus credit. Completes a full mathematics degree in three years.",
+    "groups": [
+      {
+        "id": "g-y1",
+        "label": "Year 1",
+        "subtitle": "",
+        "courses": [
+          { "id": "ug-3y-1", "name": "Calculus III (Multivariable)", "description": "Partial derivatives, multiple integrals, and vector calculus." },
+          { "id": "ug-3y-2", "name": "Differential Equations", "description": "Ordinary differential equations, systems, Laplace transforms, and applications." },
+          { "id": "ug-3y-3", "name": "Abstract Algebra I", "description": "Groups, rings, and fields with an emphasis on proof and structure." },
+          { "id": "ug-3y-4", "name": "Real Analysis I", "description": "Rigorous treatment of limits, continuity, differentiation, and Riemann integration." }
+        ]
+      },
+      {
+        "id": "g-y2",
+        "label": "Year 2",
+        "subtitle": "",
+        "courses": [
+          { "id": "ug-3y-5", "name": "Abstract Algebra II", "description": "Advanced group theory, Galois theory, and modules." },
+          { "id": "ug-3y-6", "name": "Real Analysis II", "description": "Metric spaces, uniform convergence, and an introduction to measure theory." },
+          { "id": "ug-3y-7", "name": "Complex Analysis", "description": "Analytic functions, contour integration, residues, and conformal maps." },
+          { "id": "ug-3y-8", "name": "Topology", "description": "Metric spaces, topological spaces, compactness, and connectedness." }
+        ]
+      },
+      {
+        "id": "g-y3",
+        "label": "Year 3",
+        "subtitle": "",
+        "courses": [
+          { "id": "ug-3y-9", "name": "Senior Elective I", "description": "Choose from number theory, geometry, applied mathematics, or probability." },
+          { "id": "ug-3y-10", "name": "Senior Elective II", "description": "Choose from number theory, geometry, applied mathematics, or probability." },
+          { "id": "ug-3y-11", "name": "Senior Seminar / Capstone", "description": "Independent reading, mathematical writing, and a final research presentation." }
+        ]
+      }
+    ]
+  }
+}

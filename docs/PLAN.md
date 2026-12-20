@@ -55,6 +55,10 @@ Users can move courses between groups as well as reorder within a group.
 - [ ] Visual distinction between group sections (spacing, optional divider)
 - [ ] Drag-over highlight works at the group level when dragging between sections
 
+## Phase 5b — JSON Data Files
+- [x] Replace `js/data.js` with `data/k12.json`, `data/undergrad.json`, and `data/grad.json`
+- [x] Fetch default data at page load in `js/curriculum.js`, with an error message on failure
+
 ## Phase 6 — Polish & Accessibility
 - [ ] Keyboard navigation for drag-drop (move up/down buttons as fallback)
 - [ ] ARIA labels on interactive elements

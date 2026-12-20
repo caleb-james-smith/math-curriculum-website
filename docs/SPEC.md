@@ -15,6 +15,10 @@ Each track organizes its courses into **groups**. A group represents a grade ban
 a year of study (undergraduate and graduate). Groups are always rendered in fixed order;
 only courses within and between groups can be moved by the user.
 
+Default data is stored as JSON, one file per page: `data/k12.json`, `data/undergrad.json`, and
+`data/grad.json`. Each file is an object mapping track IDs to tracks. `js/curriculum.js` fetches
+the file at page load; if that fails, an error message is shown in place of the course list.
+
 ```
 Track
 └── groups: Group[]
@@ -274,7 +278,7 @@ Track
 
 ### Track Selection
 - Displayed as tab-style buttons above the course list
-- Switching track: load from localStorage if saved, else load defaults from `data.js`
+- Switching track: load from localStorage if saved, else load defaults from `data/{page}.json`
 - Active tab visually highlighted
 
 ### Group Section Display
@@ -307,7 +311,7 @@ Track
 ### Reset to Default
 - Single click — no extra confirmation dialog
 - Clears the localStorage key for the current page + track
-- Reloads default groups and courses from `data.js` and re-renders
+- Restores default groups and courses (from `data/{page}.json`, fetched at page load) and re-renders
 
 ---
 

@@ -1,0 +1,142 @@
+{
+  "algebra": {
+    "label": "Algebra & Number Theory",
+    "description": "Preparation for research in algebraic structures, representation theory, and algebraic/analytic number theory.",
+    "groups": [
+      {
+        "id": "g-y1",
+        "label": "Year 1",
+        "subtitle": "Core Coursework",
+        "courses": [
+          { "id": "gr-al-1", "name": "Graduate Abstract Algebra", "description": "Group theory, ring theory, modules, and Galois theory at the graduate level." },
+          { "id": "gr-al-2", "name": "Algebraic Number Theory", "description": "Number fields, rings of integers, ideal class groups, and Dirichlet's unit theorem." }
+        ]
+      },
+      {
+        "id": "g-y2",
+        "label": "Year 2",
+        "subtitle": "Advanced Coursework",
+        "courses": [
+          { "id": "gr-al-3", "name": "Commutative Algebra", "description": "Noetherian rings, primary decomposition, localisation, and completion." },
+          { "id": "gr-al-4", "name": "Representation Theory", "description": "Linear representations of finite groups, characters, induced representations, and applications." },
+          { "id": "gr-al-5", "name": "Algebraic Geometry I", "description": "Affine and projective varieties, morphisms, sheaves, and an introduction to schemes." }
+        ]
+      },
+      {
+        "id": "g-y3plus",
+        "label": "Year 3+",
+        "subtitle": "Research",
+        "courses": [
+          { "id": "gr-al-6", "name": "Advanced Topics in Number Theory", "description": "Selected topics such as elliptic curves, modular forms, or L-functions." },
+          { "id": "gr-al-7", "name": "Research Seminar", "description": "Weekly seminar in algebra or number theory; reading of current literature and presentations." },
+          { "id": "gr-al-8", "name": "Dissertation Research", "description": "Original research in the chosen specialisation area, culminating in a doctoral dissertation." }
+        ]
+      }
+    ]
+  },
+  "analysis": {
+    "label": "Analysis & Topology",
+    "description": "Preparation for research in real and complex analysis, functional analysis, algebraic topology, and differential geometry.",
+    "groups": [
+      {
+        "id": "g-y1",
+        "label": "Year 1",
+        "subtitle": "Core Coursework",
+        "courses": [
+          { "id": "gr-an-1", "name": "Graduate Real Analysis", "description": "Measure theory, Lebesgue integration, L^p spaces, and Fourier analysis." },
+          { "id": "gr-an-2", "name": "Graduate Complex Analysis", "description": "Riemann surfaces, analytic continuation, and advanced function theory." }
+        ]
+      },
+      {
+        "id": "g-y2",
+        "label": "Year 2",
+        "subtitle": "Advanced Coursework",
+        "courses": [
+          { "id": "gr-an-3", "name": "Functional Analysis", "description": "Banach and Hilbert spaces, bounded operators, the spectral theorem, and distributions." },
+          { "id": "gr-an-4", "name": "Graduate Topology", "description": "Algebraic topology: fundamental group, covering spaces, singular homology, and cohomology." },
+          { "id": "gr-an-5", "name": "Differential Geometry", "description": "Smooth manifolds, tangent bundles, differential forms, and Stokes' theorem." }
+        ]
+      },
+      {
+        "id": "g-y3plus",
+        "label": "Year 3+",
+        "subtitle": "Research",
+        "courses": [
+          { "id": "gr-an-6", "name": "Riemannian Geometry", "description": "Riemannian metrics, geodesics, curvature tensors, and comparison theorems." },
+          { "id": "gr-an-7", "name": "Research Seminar", "description": "Weekly seminar in analysis or topology; reading of current literature and presentations." },
+          { "id": "gr-an-8", "name": "Dissertation Research", "description": "Original research in the chosen specialisation area, culminating in a doctoral dissertation." }
+        ]
+      }
+    ]
+  },
+  "applied": {
+    "label": "Applied Math & Physics",
+    "description": "Preparation for research in PDEs, numerical analysis, mathematical physics, and scientific computing.",
+    "groups": [
+      {
+        "id": "g-y1",
+        "label": "Year 1",
+        "subtitle": "Core Coursework",
+        "courses": [
+          { "id": "gr-ap-1", "name": "Graduate ODEs & Dynamical Systems", "description": "Existence and uniqueness theory, stability analysis, bifurcations, and chaos." },
+          { "id": "gr-ap-2", "name": "Partial Differential Equations", "description": "Classical PDEs, elliptic/parabolic/hyperbolic theory, and weak solutions in Sobolev spaces." }
+        ]
+      },
+      {
+        "id": "g-y2",
+        "label": "Year 2",
+        "subtitle": "Advanced Coursework",
+        "courses": [
+          { "id": "gr-ap-3", "name": "Numerical Analysis", "description": "Numerical methods for linear systems, ODEs, PDEs, and optimisation; error analysis." },
+          { "id": "gr-ap-4", "name": "Mathematical Physics", "description": "Classical mechanics, quantum mechanics, and statistical physics from a rigorous mathematical perspective." },
+          { "id": "gr-ap-5", "name": "Asymptotic & Perturbation Methods", "description": "Asymptotic expansions, matched asymptotics, WKB analysis, and multi-scale methods." }
+        ]
+      },
+      {
+        "id": "g-y3plus",
+        "label": "Year 3+",
+        "subtitle": "Research",
+        "courses": [
+          { "id": "gr-ap-6", "name": "Computational Mathematics", "description": "Finite element and finite difference methods, high-performance scientific computing." },
+          { "id": "gr-ap-7", "name": "Research Seminar", "description": "Weekly seminar in applied mathematics; reading of current literature and presentations." },
+          { "id": "gr-ap-8", "name": "Dissertation Research", "description": "Original research in the chosen specialisation area, culminating in a doctoral dissertation." }
+        ]
+      }
+    ]
+  },
+  "probability": {
+    "label": "Probability & Statistics",
+    "description": "Preparation for research in probability theory, stochastic processes, and mathematical statistics.",
+    "groups": [
+      {
+        "id": "g-y1",
+        "label": "Year 1",
+        "subtitle": "Core Coursework",
+        "courses": [
+          { "id": "gr-pr-1", "name": "Measure-Theoretic Probability", "description": "Probability spaces, random variables, expectation, and the major convergence theorems." },
+          { "id": "gr-pr-2", "name": "Stochastic Processes", "description": "Martingales, Brownian motion, Markov chains, and an introduction to Itô calculus." }
+        ]
+      },
+      {
+        "id": "g-y2",
+        "label": "Year 2",
+        "subtitle": "Advanced Coursework",
+        "courses": [
+          { "id": "gr-pr-3", "name": "Mathematical Statistics", "description": "Statistical estimation theory, hypothesis testing, decision theory, and asymptotic methods." },
+          { "id": "gr-pr-4", "name": "Bayesian Statistics", "description": "Bayesian inference, prior distributions, hierarchical models, and MCMC algorithms." },
+          { "id": "gr-pr-5", "name": "High-Dimensional Statistics", "description": "Statistical learning theory, concentration inequalities, and random matrix theory." }
+        ]
+      },
+      {
+        "id": "g-y3plus",
+        "label": "Year 3+",
+        "subtitle": "Research",
+        "courses": [
+          { "id": "gr-pr-6", "name": "Advanced Stochastic Analysis", "description": "Stochastic differential equations, Malliavin calculus, and stochastic optimal control." },
+          { "id": "gr-pr-7", "name": "Research Seminar", "description": "Weekly seminar in probability and statistics; reading of current literature and presentations." },
+          { "id": "gr-pr-8", "name": "Dissertation Research", "description": "Original research in the chosen specialisation area, culminating in a doctoral dissertation." }
+        ]
+      }
+    ]
+  }
+}

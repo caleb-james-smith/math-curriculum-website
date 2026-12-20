@@ -13,8 +13,10 @@ user-editable course lists (reorder, add, remove). Customizations saved to local
 | `undergraduate.html` | Undergraduate curriculum page |
 | `graduate.html` | Graduate curriculum page |
 | `css/style.css` | All styles — CSS custom properties, themes, components |
-| `js/data.js` | Default curriculum data for all tracks (ES module) |
-| `js/curriculum.js` | Render, drag-drop reorder, add/remove, localStorage sync (ES module) |
+| `data/k12.json` | Default K-12 curriculum data |
+| `data/undergrad.json` | Default undergraduate curriculum data |
+| `data/grad.json` | Default graduate curriculum data |
+| `js/curriculum.js` | Fetch default data, render, drag-drop reorder, add/remove, localStorage sync (ES module) |
 | `js/theme.js` | Dark/light mode — reads system preference, handles toggle (ES module) |
 
 ## Tech Constraints
@@ -41,6 +43,9 @@ Toggle writes `data-theme` attribute and saves choice to `localStorage` key `the
 
 Courses are organized into **groups** (grade bands for K-12, years for undergrad/grad).
 Each track has a `groups` array; each group has its own `courses` array.
+
+Defaults live in `data/{page}.json` (page identifiers below), one object per file keyed by track ID.
+`initCurriculum(page, defaultTrackId)` fetches the file at runtime, so the site must be served over HTTP.
 
 ```js
 // Track shape

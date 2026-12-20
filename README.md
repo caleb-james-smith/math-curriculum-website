@@ -37,26 +37,41 @@ Then visit http://localhost:8000.
 
 ## Editing Default Curriculum Content
 
-All default course data lives in `js/data.js`. Each track is an object with a `label` and a `courses` array:
+Default course data lives in the `data/` folder, with one JSON file per page:
 
-```js
-export const k12Tracks = {
-  regular: {
-    label: "Regular",
-    courses: [
-      { id: "k12-r-1", name: "Course Name", description: "Short description." },
-      // ...
+| Page | File |
+|---|---|
+| K-12 | `data/k12.json` |
+| Undergraduate | `data/undergrad.json` |
+| Graduate | `data/grad.json` |
+
+Each file maps track IDs to tracks. A track has a `groups` array (grade bands or years), and each group has a `courses` array:
+
+```json
+{
+  "regular": {
+    "label": "Regular",
+    "description": "Short track description.",
+    "groups": [
+      {
+        "id": "g-elem",
+        "label": "Elementary School",
+        "subtitle": "Grades K–5",
+        "courses": [
+          { "id": "k12-r-1", "name": "Course Name", "description": "Short description." }
+        ]
+      }
     ]
   }
 }
 ```
 
-Add, remove, or reorder entries in `courses` to change the defaults. Keep `id` values unique within a track.
+Add, remove, or reorder entries in `courses` to change the defaults. Keep `id` values unique within a track. JSON does not allow comments or trailing commas.
 
-> **Note:** Editing `data.js` only affects the defaults shown to first-time visitors or after "Reset to Default". Existing localStorage saves are not affected until the user resets.
+> **Note:** Editing these files only affects the defaults shown to first-time visitors or after "Reset to Default". Existing localStorage saves are not affected until the user resets.
 
 ## Customizing the Site
 
 - **Colors / theme**: Edit the CSS custom properties at the top of `css/style.css`.
-- **Adding a new track**: Add an entry to the appropriate object in `js/data.js`, then add a tab button in the corresponding HTML file.
-- **Adding a new level page**: Create a new HTML file following the pattern of `k12.html`, add the data to `js/data.js`, and link it from `index.html`.
+- **Adding a new track**: Add an entry to the appropriate file in `data/`, then add a tab button in the corresponding HTML file.
+- **Adding a new level page**: Create a new HTML file following the pattern of `k12.html`, add its data as `data/<page>.json` (matching the page name passed to `initCurriculum`), and link it from `index.html`.

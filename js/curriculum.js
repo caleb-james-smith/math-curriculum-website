@@ -1,4 +1,4 @@
-// curriculum.js — render grouped tracks, handle drag-drop, add/remove, localStorage
+// curriculum.js — load default tracks, render groups, handle drag-drop, add/remove, localStorage
 
 const STORAGE_PREFIX = 'curriculum-';
 
@@ -31,6 +31,26 @@ function saveGroups(page, trackId, groups) {
 
 function resetGroups(page, trackId) {
   localStorage.removeItem(storageKey(page, trackId));
+}
+
+// ── Default data ──────────────────────────────────────────────────────────────
+
+async function loadTracks(page) {
+  const url = `data/${page}.json`;
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`Failed to load ${url}: HTTP ${response.status}`);
+  return response.json();
+}
+
+function renderLoadError() {
+  const container = document.getElementById('course-list');
+  if (!container) return;
+
+  const message = document.createElement('div');
+  message.className = 'course-empty';
+  message.setAttribute('role', 'alert');
+  message.textContent = 'The curriculum could not be loaded. Please refresh the page to try again.';
+  container.replaceChildren(message);
 }
 
 // ── State ─────────────────────────────────────────────────────────────────────
@@ -318,11 +338,15 @@ function closeModal() {
 
 // ── Init ──────────────────────────────────────────────────────────────────────
 
-export function initCurriculum(page, tracks, defaultTrackId) {
-  state.page    = page;
-  state.tracks  = tracks;
-  state.trackId = defaultTrackId;
-  state.groups  = loadGroups(page, defaultTrackId, tracks[defaultTrackId].groups);
+export async function initCurriculum(page, defaultTrackId) {
+  state.page = page;
+  try {
+    state.tracks = await loadTracks(page);
+  } catch (err) {
+    console.error(err);
+    renderLoadError();
+    return;
+  }
 
   document.querySelectorAll('.track-tab').forEach(btn => {
     btn.addEventListener('click', () => switchTrack(btn.dataset.trackId));
