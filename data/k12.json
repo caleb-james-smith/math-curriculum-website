@@ -73,7 +73,7 @@
   },
   "advanced2": {
     "label": "2 Years Advanced",
-    "description": "Further accelerated track, starting pre-algebra in 6th grade. Reaches Multivariable Calculus by senior year.",
+    "description": "Further accelerated track, starting pre-algebra in 6th grade. Reaches AP Calculus BC by senior year.",
     "groups": [
       {
         "id": "g-elem",
@@ -100,8 +100,8 @@
         "courses": [
           { "id": "k12-a2-4", "name": "Algebra II", "description": "Polynomials, rational and exponential functions, logarithms, and conic sections." },
           { "id": "k12-a2-5", "name": "Pre-Calculus", "description": "Trigonometric functions, sequences, series, limits, and analytic geometry." },
-          { "id": "k12-a2-7", "name": "AP Calculus BC", "description": "Differential and integral calculus of single-variable functions, infinite series, and parametric and polar curves at the AP level." },
-          { "id": "k12-a2-9", "name": "Multivariable Calculus", "description": "Partial derivatives, multiple integrals, line and surface integrals, and vector calculus theorems." }
+          { "id": "k12-a2-6", "name": "AP Calculus AB", "description": "Differential and integral calculus of single-variable functions at the AP level." },
+          { "id": "k12-a2-7", "name": "AP Calculus BC", "description": "Differential and integral calculus of single-variable functions, infinite series, and parametric and polar curves at the AP level." }
         ]
       }
     ]
